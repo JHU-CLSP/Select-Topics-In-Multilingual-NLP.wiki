@@ -1,8 +1,7 @@
 | Week | Topic | Presenter | Paper (With Link) |
 |------|-------|-----------|-------------------|
 | January 23, 2023 | Welcome and Topic Selection | David Yarowsky and Kenton Murray |  | 
-| January 30, 2023 | Low-Resource | Kenton Murray | [FLEURS](https://arxiv.org/pdf/2205.12446v1.pdf) with [slides]
-(https://github.com/JHU-CLSP/Select-Topics-In-Multilingual-NLP/files/10540690/FLEURS-readinggroup.pdf)
+| January 30, 2023 | Low-Resource | Kenton Murray | [FLEURS](https://arxiv.org/pdf/2205.12446v1.pdf) with [slides](https://github.com/JHU-CLSP/Select-Topics-In-Multilingual-NLP/files/10540690/FLEURS-readinggroup.pdf)
  |
 | | | with some [FLoRes-101](https://aclanthology.org/2022.tacl-1.30.pdf) and [v1.0](https://aclanthology.org/D19-1632.pdf) and a bit of [FLORES-200](https://scontent-iad3-1.xx.fbcdn.net/v/t39.8562-6/292295068_402295381932691_8903854229220968087_n.pdf?_nc_cat=102&ccb=1-7&_nc_sid=ad8a9d&_nc_ohc=9ZCQ_n4zmtwAX_nC81R&_nc_ht=scontent-iad3-1.xx&oh=00_AfCfNa4QHOAJyDSUVZe5TQ_yKQmdkCG6loAptf8SNPrPew&oe=63DD6D53) |
 | February 6, 2023 |  |  |  |
