@@ -5,7 +5,7 @@
 | February 6, 2023 | Typology | Rachel Wicks  | [From Phonology to Syntax: Unsupervised Linguistic Typology at Different Levels with Language Embeddings](https://aclanthology.org/N18-1083/) with maybe some [background](https://aclanthology.org/C16-1123/) |
 | February 13, 2023 | Phonology | Henry Li | [Investigating phonological theories with crowd-sourced data: The Inventory Size Hypothesis in the light of Lingua Libre](https://aclanthology.org/2022.sigmorphon-1.3/) and [Domain-Informed Probing of wav2vec 2.0 Embeddings for Phonetic Features](https://aclanthology.org/2022.sigmorphon-1.9/) |
 | February 20, 2023 | [Code-switching](https://docs.google.com/presentation/d/1AXxv324HM3u02KBFDmQ8H9dPk5wIj7m5IAWZjfNv8EU/edit?usp=sharing) | Stella Li | [Are Multilingual Models Effective in Code-Switching?](https://aclanthology.org/2021.calcs-1.20.pdf) and [Language Models for Code-switch Detection of te reo Maori and English in a Low-resource Setting](https://aclanthology.org/2022.findings-naacl.49.pdf) |
-| February 27, 2023 |  |  |  | 
+| February 27, 2023 | Codeswitching | Bismarck Odoom | [End-to-End Speech Translation for Code Switched Speech](https://aclanthology.org/2022.findings-acl.113/) | 
 | March 6, 2023 |  |  |  |
 | March 13, 2023 |  |  |  |
 | March 20, 2023 | Spring Break |  |  |
