@@ -7,7 +7,7 @@
 | February 20, 2023 | [Code-switching](https://docs.google.com/presentation/d/1AXxv324HM3u02KBFDmQ8H9dPk5wIj7m5IAWZjfNv8EU/edit?usp=sharing) | Stella Li | [Are Multilingual Models Effective in Code-Switching?](https://aclanthology.org/2021.calcs-1.20.pdf) and [Language Models for Code-switch Detection of te reo Maori and English in a Low-resource Setting](https://aclanthology.org/2022.findings-naacl.49.pdf) |
 | February 27, 2023 | Codeswitching | Bismarck Odoom | [End-to-End Speech Translation for Code Switched Speech](https://aclanthology.org/2022.findings-acl.113/) | 
 | March 6, 2023 | Representation Learning | Tianjian Li  | [Discovering Low-rank Subspaces for Language-agnostic Multilingual Representations](https://aclanthology.org/2022.emnlp-main.379) (Xie et al., EMNLP 2022) and [slides](https://docs.google.com/presentation/d/1aTW8vCX4YjmwEpJVX1q3I01LLee8neSQMCaDDg5lNJM/edit?usp=sharing)|
-| March 13, 2023 |  |  |  |
+| March 13, 2023 | Representation Learning | Kenton Murray | [IsoScore: Measuring the Uniformity of Embedding Space Utilization](https://aclanthology.org/2022.findings-acl.262.pdf) |
 | March 20, 2023 | Spring Break |  |  |
 | March 27, 2023 |  |  |  |
 | April 3, 2023 |  |  |  |
