@@ -10,7 +10,7 @@
 | March 13, 2023 | Representation Learning | Kenton Murray | [IsoScore: Measuring the Uniformity of Embedding Space Utilization](https://aclanthology.org/2022.findings-acl.262.pdf) and [slides](https://docs.google.com/presentation/d/1BhY16AecpwlsA8CPLapqw4hRNOpsbSxBKa-MHewIlaE/edit?usp=sharing)|
 | March 20, 2023 | Spring Break |  |  |
 | March 27, 2023 |  |  |  |
-| April 3, 2023 | Representation Learning | Ujvala Pradeep  | [An Isotropy Analysis in the Multilingual BERT Embedding Space](https://arxiv.org/pdf/2110.04504.pdf) |
+| April 3, 2023 | Representation Learning | Ujvala Pradeep  | [An Isotropy Analysis in the Multilingual BERT Embedding Space](https://arxiv.org/pdf/2110.04504.pdf) [slides](https://docs.google.com/presentation/d/1foY6SXElZhFC6G1EfTcCqHYj4YJaLqZA79zssRkvZ_Y/edit?usp=sharing)|
 | April 10, 2023 |  |  |  |
 | April 17, 2023 |  |  |  |
 | April 24, 2023 |  |  |  |
