@@ -12,6 +12,6 @@
 | March 27, 2023 |  |  |  |
 | April 3, 2023 | Representation Learning | Ujvala Pradeep  | [An Isotropy Analysis in the Multilingual BERT Embedding Space](https://arxiv.org/pdf/2110.04504.pdf) and [slides](https://docs.google.com/presentation/d/1foY6SXElZhFC6G1EfTcCqHYj4YJaLqZA79zssRkvZ_Y/edit?usp=sharing)|
 | April 10, 2023 | Multilingual Transfer | Neha Verma | [Match the Script, Adapt if Multilingual: Analyzing the Effect of Multilingual Pretraining on Cross-lingual Transferability](https://aclanthology.org/2022.acl-long.106.pdf) and [slides](https://docs.google.com/presentation/d/1cxjV85Uz_MCkfTNzyRn-gzQNbIzrwVqCxaJAqfiAf_A/edit?usp=sharing) |
-| April 17, 2023 |  |  |  |
+| April 17, 2023 | Multilingual Modeling | Nikhil Sharma | [XLM-V: Overcoming the Vocabulary Bottleneck in Multilingual Masked Language Models](https://arxiv.org/abs/2301.10472) |
 | April 24, 2023 |  | Kelly Marchisio |  |
 
