@@ -6,3 +6,4 @@ Semester:
 * [Fall 2022](Fall_2022)
 * [Spring 2023](Spring_2023)
 * [Fall 2023](Fall_2023)
+* [Spring 2024](Spring_2024)
