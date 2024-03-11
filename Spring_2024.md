@@ -7,7 +7,7 @@
 | February 19, 2024 | Data sampling |  | [Adapt-and-Adjust: Overcoming the Long Tail Problem in Multilingual Speech Recognition](https://arxiv.org/pdf/2012.01687.pdf) <br> [Sampling Imbalanced Data for Multilingual Machine Translation: An Overview of Techniques](https://link.springer.com/chapter/10.1007/978-3-031-35510-3_40) (Niyati) <br> [A systematic study of the class imbalance problem in convolutional neural networks (Buda et al., Neural Networks 2018)](https://arxiv.org/abs/1710.05381) (Tianjian) <br>[Beyond English-Centric Bitexts for Better Multilingual Language Representation Learning](https://aclanthology.org/2023.acl-long.856.pdf) (Kenton) <br> [ML-SUPERB](https://arxiv.org/pdf/2305.10615.pdf) (Nate) <br> [On the Pareto Front of Multilingual Neural Machine Translation](https://arxiv.org/pdf/2304.03216.pdf) (Henry)|
 | February 26, 2024 |  |  |  | 
 | March 5, 2024 |  |   | |
-| March 12, 2024 |  |  | |
+| March 12, 2024 | Isormophism in Multilingual Spaces | Niyati | [The Secret is in the Spectra: Predicting Cross-lingual Task Performance with Spectral Similarity Measures](https://aclanthology.org/2020.emnlp-main.186.pdf) <br> [Are All Good Word Vector Spaces Isomorphic?](https://aclanthology.org/2020.emnlp-main.257.pdf) <br> [IsoVec: Controlling the Relative Isomorphism of Word Embedding Spaces](https://aclanthology.org/2022.emnlp-main.404.pdf) |
 | March 19, 2024 | Spring Break |  |  |
 | March 26, 2024 |  |  |  |
 | April 2, 2024 |  |   | |
